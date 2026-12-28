@@ -1,6 +1,6 @@
 # QuotaRewind
 
-**Review a Codex quota drop without sending anyone your chat history.**
+**Check how much local input each point of your Codex allowance covered. Compare periods and export one focused support report.**
 
 [**Try the interactive demo**](https://quotarewind.golden-teal-7070.chatgpt.site/) · [Review a 5-minute drop](https://quotarewind.golden-teal-7070.chatgpt.site/app#en:cache) · [Answer two questions](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing)
 
@@ -9,6 +9,10 @@
 Unzip, open **QuotaRewind.html** in Chrome or Edge, and try the built-in sample. Free, no account, no API key. All analysis runs in your browser. You can disconnect from the internet before opening it.
 
 ![QuotaRewind showing an illustrative 21 percentage point change and two other intervals](preview-en.png)
+
+## Compare periods with the same model and effort
+
+Open **Compare** in the built-in sample. The latest group shows 50,828 input tokens per percentage point, compared with 76,832 across the three earlier groups. Nine points are missing local activity. [Check how those nine points change the result](COMPARE.md) or [watch the 25-second report walkthrough](https://quotarewind.golden-teal-7070.chatgpt.site/tour-en.mp4).
 
 ## Review a specific drop
 

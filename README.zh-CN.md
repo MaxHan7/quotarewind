@@ -1,6 +1,6 @@
 # QuotaRewind · Codex 额度复盘
 
-用同一周期内的两次余额读数，对照本机活动，生成可以自行核对和分享的中英文说明。
+对照同模型、同推理强度的历史周期，看看每消耗一个百分点对应多少本机输入。也可只输入两次剩余额度，生成中英文复盘说明。
 
 [**在线试用**](https://quotarewind.golden-teal-7070.chatgpt.site/zh) · [查看五分钟示例](https://quotarewind.golden-teal-7070.chatgpt.site/app#zh:cache) · [两题匿名反馈](https://quotarewind.golden-teal-7070.chatgpt.site/zh#pricing)
 
@@ -17,6 +17,10 @@
 3. 在重点时段查看前后余额、本机输入量、缓存变化和多会话活动。也可以在区间明细中自选两个读数。
 4. 生成中文或英文 Markdown、JSON 说明。向外分享前请复核，公开讨论时建议切换到相对时间。周期对比和 CSV 使用 UTC。
 5. 数据只在当前页面处理。原始聊天、文件路径、代码和原始 ID 不会写入报告。时间、模型和使用模式仍可能识别个人，请自行判断是否适合分享。
+
+## 核对历史周期
+
+打开内置示例的「周期对比」。最近一组每个百分点对应 50,828 个输入词元，历史三组为 76,832。最近一组有 9 个百分点没有匹配到本机用量。[查看这 9 点对结论的影响](COMPARE.md#中文步骤) 或[观看 25 秒中文报告演示](https://quotarewind.golden-teal-7070.chatgpt.site/tour-zh.mp4)。
 
 ## 如何理解
 

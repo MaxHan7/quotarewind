@@ -27,6 +27,8 @@ All values below come from the **synthetic sample**. Input includes cached input
 
 The selected group has **33.8% less local input per point** than the earlier groups. Nine of its points have no matching local usage in the chosen files. If you exclude just those nine points, the difference becomes **20.6%**. The earlier groups in this sample have no unmatched points.
 
+![Effect of excluding nine points without matching activity](media/gap-en.png)
+
 The third row is a sensitivity check calculated from the CSV. QuotaRewind 1.0 shows the second row and lists the unmatched points separately. Neither result identifies a price change, an error or which request caused a drop.
 
 The sample overview shows a 62-point drop across all sessions. Eight points overlap activity from multiple sessions, leaving 54 in this comparison. Within each group, adjacent readings need a matching session, model, effort and reset. Intervals may be disjoint. Earlier groups must end before the selected one starts, match the model and effort and cover at least 20 points each. A selected group under 20 points has no relative change. Workload, cache mix, shared usage, rounding and delays all matter.
@@ -42,5 +44,7 @@ If you use Node.js, download [verify-sample.mjs](verify-sample.mjs) and [compari
 示例总览显示下降 62 个百分点。其中 8 个百分点所在时段有多个会话的活动，单一会话比较时排除，剩余 54 个百分点。此前三组的输入总数为 9,680,769，除以 126 个百分点，约为每点 76,832。最近一组为 2,744,689 除以 54，约为每点 50,828，比基准低 33.8%。
 
 其中 9 个百分点没有匹配到本机用量。若单独去掉这 9 点，每点输入约为 60,993，与此前的差异缩小为 20.6%。这是额外的敏感性检查。1.0 版保留这 9 点并单独标出。两个数字都来自模拟数据，不能据此推断官方费率。
+
+![排除无本机活动时段后，每点输入量从 50,828 变为 60,993](media/gap-zh.png)
 
 核对自己的情况时，只导入同一账号的文件。对比要求组内相邻读数的会话、模型、推理强度和重置时间相符。历史组需要在目标组开始前结束，模型和推理强度相同，且各自下降至少 20 个百分点。目标组不足 20 点时不计算相对变化。任务、缓存、读数延迟和跨设备共享均会影响结果。

@@ -2,6 +2,8 @@
 
 **Review a Codex quota drop without sending anyone your chat history.**
 
+[**Try the interactive demo**](https://quotarewind.golden-teal-7070.chatgpt.site/) · [Review a 5-minute drop](https://quotarewind.golden-teal-7070.chatgpt.site/app#en:cache) · [Answer two questions](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing)
+
 [Download v1.0.0 · ZIP](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind-v1.0.0.zip) · [Single HTML file](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind.html) · [中文说明](README.zh-CN.md) · [Example report](sample-report.md)
 
 Unzip, open **QuotaRewind.html** in Chrome or Edge, and try the built-in sample. Free, no account, no API key. All analysis runs in your browser. You can disconnect from the internet before opening it.
@@ -31,6 +33,8 @@ In the synthetic sample, the balance moves from 78% to 57% in five minutes. Ther
 ## Validation and feedback
 
 We checked two session totals and 17 period groups against the author's CSV files in the [public evidence package for issue #69458](https://github.com/openai/codex/issues/69458). The selected measurements agreed across all 17 groups. That checks our arithmetic on one sample, not the provider's billing.
+
+**Would batch reports, custom templates or weekly summaries save you time?** [Take the optional two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). QuotaRewind 1.0 is free. No checkout or sign-up.
 
 **What did you still have to do by hand?** [Open a feedback issue](https://github.com/MaxHan7/quotarewind/issues/new/choose) with a description or made-up numbers. Never post raw logs, credentials, identifying paths, personal information or customer code.
 

@@ -10,7 +10,7 @@ The downloadable app is one HTML file. It does not need an account, API key, bro
 
 ## Using the website
 
-The hosted version loads over the internet. Its hosting provider can process normal web requests and add browser checks. The landing page counts selected opens, sample launches and downloads by day, language and action. The app’s counters skip these actions if the browser sends DNT or GPC. The optional survey records aggregate counts by day, language and the two selected options. These counters do not store personal identifiers, logs or report contents. They count actions, not unique people.
+The hosted version loads over the internet. Its hosting provider can process normal web requests and add browser checks. The landing page counts selected opens, sample launches and downloads by day, language and action. The app’s counters skip these actions if the browser sends DNT or GPC. The comparison calculator uses the entered numbers within the page. The optional survey records aggregate counts by day, language and the two selected options. These counters do not store personal identifiers, logs or report contents. They count actions, not unique people.
 
 For sensitive sessions, verify the downloaded ZIP, disconnect and open the HTML locally. The checksums apply to the release files. A browser’s saved copy of the hosted page can differ.
 

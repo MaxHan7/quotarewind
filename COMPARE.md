@@ -1,6 +1,8 @@
 # Does your Codex allowance cover less work?
 
-[中文步骤](#中文步骤) · [Open the app](https://quotarewind.golden-teal-7070.chatgpt.site/app#en) · [See the sample CSV](comparison.csv) · [Download the offline release](https://github.com/MaxHan7/quotarewind/releases/tag/v1.0.0)
+[Try the calculator](https://quotarewind.golden-teal-7070.chatgpt.site/#compare) · [中文步骤](#中文步骤) · [Open the app](https://quotarewind.golden-teal-7070.chatgpt.site/app#en) · [See the sample CSV](comparison.csv) · [Download the offline release](https://github.com/MaxHan7/quotarewind/releases/tag/v1.0.0)
+
+**Have just the totals?** Open the [web calculator](https://quotarewind.golden-teal-7070.chatgpt.site/#compare) and choose **Enter totals**. For each period enter the input token count, the drop and any unmatched points. Switch between **All readings** and **Matched only**. The second setting removes unmatched points from both sides and checks the 20-point threshold again. Do this only for comparable periods from the same account and window length. The calculator runs on the page and uses no log files.
 
 A lower allowance balance alone does not tell you whether today's work took more input. Use the **Compare** tab to check local input tokens per percentage point (pp) across periods with the same model and reasoning effort.
 
@@ -32,6 +34,8 @@ The sample overview shows a 62-point drop across all sessions. Eight points over
 If you use Node.js, download [verify-sample.mjs](verify-sample.mjs) and [comparison.csv](comparison.csv) to one folder, inspect the short script and run `node verify-sample.mjs`. To check a fresh export of the built-in sample, use `node verify-sample.mjs path/to/sample-quotarewind-periods.csv`. Only synthetic sample exports are accepted. No package install, network or real logs are needed.
 
 ## 中文步骤
+
+[网页版计算器](https://quotarewind.golden-teal-7070.chatgpt.site/zh#compare) 提供「输入两期数据」选项。两期须来自同一账号，模型、推理强度和窗口长度相同。分别填写输入词元数、降幅和未匹配点数。切换到「只看有记录的时段」后，两期都去掉未匹配点数，并重新检查是否满 20 点。计算只在网页中进行，无需上传文件。
 
 [打开中文版](https://quotarewind.golden-teal-7070.chatgpt.site/app#zh) 后保留示例数据，选择「周期对比」，保留五小时窗口和默认模型的高推理强度，查看最近一组。导出 CSV 可核对全部四组，导出对比报告可查看选中的一组。两种文件都包含 UTC 时间。
 

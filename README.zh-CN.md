@@ -2,7 +2,7 @@
 
 对照同模型、同推理强度的历史周期，看看每消耗一个百分点对应多少本机输入。也可只输入两次剩余额度，生成中英文复盘说明。
 
-[**在线试用**](https://quotarewind.golden-teal-7070.chatgpt.site/zh) · [查看五分钟示例](https://quotarewind.golden-teal-7070.chatgpt.site/app#zh:cache) · [两题匿名反馈](https://quotarewind.golden-teal-7070.chatgpt.site/zh#pricing)
+[**在线试用**](https://quotarewind.golden-teal-7070.chatgpt.site/zh) · [输入两期数据](https://quotarewind.golden-teal-7070.chatgpt.site/zh#compare) · [查看五分钟示例](https://quotarewind.golden-teal-7070.chatgpt.site/app#zh:cache) · [两题匿名反馈](https://quotarewind.golden-teal-7070.chatgpt.site/zh#pricing)
 
 [下载离线版 ZIP](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind-v1.0.0.zip) · [直接下载 HTML](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind.html) · [English](README.md) · [中文报告示例](sample-report.zh-CN.md)
 
@@ -29,5 +29,7 @@
 每条超过 1 MiB 的记录会跳过并计数。缺少本机记录还可能与没有导入其他文件、云任务、其他设备或共享额度有关。请以[官方用量说明](https://developers.openai.com/codex/pricing/)和账户信息为准。
 
 我们对照了 [GitHub #69458 的公开脱敏样本](https://github.com/openai/codex/issues/69458)。两份会话合计和 17 组比较的所选指标与作者的计算结果一致。这个结果只验证了一份样本的统计过程。
+
+想看批量导出的效果，可以[下载包含 14 份示例报告的样包](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip)。目前工具包尚未开售。
 
 欢迎[用文字或虚构数字说明体验](https://github.com/MaxHan7/quotarewind/issues/new/choose)。请勿上传原始日志、密钥、公司代码或私人信息。本仓库用于分发工具和说明，QuotaRewind 是独立产品，与 OpenAI 无隶属关系。

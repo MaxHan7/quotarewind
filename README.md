@@ -2,7 +2,7 @@
 
 **Check how much local input each point of your Codex allowance covered. Compare periods and export one focused support report.**
 
-[**Try the interactive demo**](https://quotarewind.golden-teal-7070.chatgpt.site/) · [Review a 5-minute drop](https://quotarewind.golden-teal-7070.chatgpt.site/app#en:cache) · [Answer two questions](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing)
+[**Try the interactive demo**](https://quotarewind.golden-teal-7070.chatgpt.site/) · [Compare two periods](https://quotarewind.golden-teal-7070.chatgpt.site/#compare) · [Review a 5-minute drop](https://quotarewind.golden-teal-7070.chatgpt.site/app#en:cache)
 
 [Download v1.0.0 · ZIP](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind-v1.0.0.zip) · [Single HTML file](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind.html) · [中文说明](README.zh-CN.md) · [Example report](sample-report.md)
 
@@ -31,14 +31,14 @@ In the synthetic sample, the balance moves from 78% to 57% in five minutes. Ther
 - Local logs may miss cloud tasks, other devices and shared ChatGPT usage. Readings can be delayed or rounded. A gap means no matching entry was found in the selected files. Only the provider can verify the account ledger.
 - Comparisons group adjacent, compatible readings with a known session, model, effort and reset. A baseline needs an earlier group with a drop of at least 20 percentage points. Differences in workload and cache behavior affect the result.
 - The app uses no analytics SDK, account connection or server-side parsing. Raw prompts, paths, source text and response IDs are left out of the export. Review times, models and usage patterns before sharing.
-- First release tested in desktop Chrome. Individual lines over 1 MiB are skipped and counted. If the file format has changed or a period has no usable readings, use manual entry.
+- First release tested in desktop Chrome and Edge. Individual lines over 1 MiB are skipped and counted. If the file format has changed or a period has no usable readings, use manual entry.
 - [Privacy and file verification](PRIVACY.md) · [Release checksums](SHA256SUMS.txt) · [Official usage guidance](https://developers.openai.com/codex/pricing/)
 
 ## Validation and feedback
 
 We checked two session totals and 17 period groups against the author's CSV files in the [public evidence package for issue #69458](https://github.com/openai/codex/issues/69458). The selected measurements agreed across all 17 groups. That checks our arithmetic on one sample, not the provider's billing.
 
-**Would batch reports, custom templates or weekly summaries save you time?** [Take the optional two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). QuotaRewind 1.0 is free. No checkout or sign-up.
+**Would batch reports, custom templates or weekly summaries save you time?** [Take the optional two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). The optional toolkit preview includes a [sample ZIP with 14 reports](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip). QuotaRewind 1.0 is free. No checkout or sign-up.
 
 **What did you still have to do by hand?** [Open a feedback issue](https://github.com/MaxHan7/quotarewind/issues/new/choose) with a description or made-up numbers. Never post raw logs, credentials, identifying paths, personal information or customer code.
 

@@ -1,0 +1,27 @@
+# QuotaRewind · Codex 额度复盘
+
+用同一周期内的两次余额读数，对照本机活动，生成可以自行核对和分享的中英文说明。
+
+[下载离线版 ZIP](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind-v1.0.0.zip) · [直接下载 HTML](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind.html) · [English](README.md) · [中文报告示例](sample-report.zh-CN.md)
+
+解压后在 Chrome 或 Edge 打开 **QuotaRewind.html**。应用内含演示数据，免费使用，无需密钥或账号。断开网络后仍可使用。
+
+![QuotaRewind 中文版合成示例](preview-zh.png)
+
+## 使用步骤
+
+1. 选择同一账号、同一工作区的 `rollout-*.jsonl` 日志。Windows 可在资源管理器中输入 `%USERPROFILE%\.codex\sessions`。macOS 或 Linux 可打开 `~/.codex/sessions`。如果设置了 `CODEX_HOME`，请使用该目录下的 `sessions`。
+2. 没有日志时，手工输入同一周期内两次**剩余**百分比。根据自己的账户选择短时或每周窗口。
+3. 在重点时段查看前后余额、本机输入量、缓存变化和多会话活动。也可以在区间明细中自选两个读数。
+4. 生成中文或英文 Markdown、JSON 说明。向外分享前请复核，公开讨论时建议切换到相对时间。周期对比和 CSV 使用 UTC。
+5. 数据只在当前页面处理。原始聊天、文件路径、代码和原始 ID 不会写入报告。时间、模型和使用模式仍可能识别个人，请自行判断是否适合分享。
+
+## 如何理解
+
+示例中，5 分钟内剩余额度从 78% 到 57%，下降 21 个百分点。同期出现了两条本机记录，其中一次缓存命中率下降。可以据此排查这个时段，但无法直接判断服务端扣费原因。
+
+每条超过 1 MiB 的记录会跳过并计数。缺少本机记录还可能与没有导入其他文件、云任务、其他设备或共享额度有关。请以[官方用量说明](https://developers.openai.com/codex/pricing/)和账户信息为准。
+
+我们对照了 [GitHub #69458 的公开脱敏样本](https://github.com/openai/codex/issues/69458)。两份会话合计和 17 组比较的所选指标与作者的计算结果一致。这个结果只验证了一份样本的统计过程。
+
+欢迎[用文字或虚构数字说明体验](https://github.com/MaxHan7/quotarewind/issues/new/choose)。请勿上传原始日志、密钥、公司代码或私人信息。本仓库用于分发工具和说明，QuotaRewind 是独立产品，与 OpenAI 无隶属关系。

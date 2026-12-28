@@ -1,0 +1,34 @@
+name: Product feedback
+description: Tell us what took extra work without sharing logs.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not paste logs, prompts, screenshots of real work, customer information or credentials."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which step?
+      options:
+        - Trying the sample
+        - Choosing files or entering readings
+        - Understanding a quota change
+        - Preparing a report
+        - Comparing periods
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: What were you trying to learn, and where did you get stuck?
+      description: Use words or invented numbers. For a bug please include browser, operating system and app version.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Privacy
+      options:
+        - label: I have removed raw logs, private data, code and identifiers.
+          required: true

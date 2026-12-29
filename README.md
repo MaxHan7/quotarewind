@@ -6,7 +6,9 @@
 
 [Download v1.0.0 · ZIP](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind-v1.0.0.zip) · [Single HTML file](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind.html) · [中文说明](README.zh-CN.md) · [Example report](sample-report.md)
 
-Unzip, open **QuotaRewind.html** in Chrome or Edge, and try the built-in sample. Free, no account, no API key. All analysis runs in your browser. You can disconnect from the internet before opening it.
+**Already cloned this repository or used Code → Download ZIP on `main`?** Open **QuotaRewind.html** in the top folder after extraction. It is the same [verified file](SHA256SUMS.txt) as the v1.0.0 download. No installation or build step.
+
+Use desktop Chrome or Edge and try the built-in sample. Free, no account, no API key. You can disconnect before opening the file. All analysis runs in your browser.
 
 ![QuotaRewind showing an illustrative 21 percentage point change and two other intervals](preview-en.png)
 
@@ -38,8 +40,8 @@ In the synthetic sample, the balance moves from 78% to 57% in five minutes. Ther
 
 We checked two session totals and 17 period groups against the author's CSV files in the [public evidence package for issue #69458](https://github.com/openai/codex/issues/69458). The selected measurements agreed across all 17 groups. That checks our arithmetic on one sample, not the provider's billing.
 
-**Would batch reports, custom templates or weekly summaries save you time?** [Take the optional two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). The optional toolkit preview includes a [sample ZIP with 14 reports](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip). QuotaRewind 1.0 is free. No checkout or sign-up.
+**Would batch reports, custom templates or weekly summaries save you time?** [Take the optional two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). You can [browse all 14 example reports](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing) or [download the sample ZIP](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip). QuotaRewind 1.0 is free. No checkout or sign-up.
 
 **What did you still have to do by hand?** [Open a feedback issue](https://github.com/MaxHan7/quotarewind/issues/new/choose) with a description or made-up numbers. Never post raw logs, credentials, identifying paths, personal information or customer code.
 
-This repository hosts public releases and documentation. QuotaRewind is an independent utility, unaffiliated with OpenAI.
+This repository contains the built offline app, guides and a sample verification script. QuotaRewind is an independent utility, unaffiliated with OpenAI.

@@ -2,11 +2,13 @@
 
 对照同模型、同推理强度的历史周期，看看每消耗一个百分点对应多少本机输入。也可只输入两次剩余额度，生成中英文复盘说明。
 
-[**在线试用**](https://quotarewind.golden-teal-7070.chatgpt.site/zh) · [输入两期数据](https://quotarewind.golden-teal-7070.chatgpt.site/zh#compare) · [查看五分钟示例](https://quotarewind.golden-teal-7070.chatgpt.site/app#zh:cache) · [两题匿名反馈](https://quotarewind.golden-teal-7070.chatgpt.site/zh#pricing)
+[**在线试用**](https://quotarewind.golden-teal-7070.chatgpt.site/zh) · [输入两期数据](https://quotarewind.golden-teal-7070.chatgpt.site/zh#compare) · [查看五分钟示例](https://quotarewind.golden-teal-7070.chatgpt.site/app#zh:cache) · [在线预览 14 份模拟报告和匿名反馈](https://quotarewind.golden-teal-7070.chatgpt.site/zh#pricing)
 
 [下载离线版 ZIP](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind-v1.0.0.zip) · [直接下载 HTML](https://github.com/MaxHan7/quotarewind/releases/latest/download/QuotaRewind.html) · [English](README.md) · [中文报告示例](sample-report.zh-CN.md)
 
-解压后在 Chrome 或 Edge 打开 **QuotaRewind.html**。应用内含演示数据，免费使用，无需密钥或账号。断开网络后仍可使用。
+**如果已经克隆仓库，或在 `main` 分支点了 Code → Download ZIP**，解压后用桌面版 Chrome 或 Edge 打开顶层目录里的 **QuotaRewind.html**。它与 v1.0.0 发行版的单文件[校验值](SHA256SUMS.txt)一致，无需安装、编译或再次下载。
+
+应用内含演示数据，免费使用，无需密钥或账号。可以先断开网络再打开。
 
 ![QuotaRewind 中文版合成示例](preview-zh.png)
 

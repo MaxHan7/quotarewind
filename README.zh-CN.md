@@ -34,4 +34,10 @@
 
 想看批量导出的效果，可以[下载包含 14 份示例报告的样包](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip)。目前工具包尚未开售。
 
-欢迎[用文字或虚构数字说明体验](https://github.com/MaxHan7/quotarewind/issues/new/choose)。请勿上传原始日志、密钥、公司代码或私人信息。本仓库用于分发工具和说明，QuotaRewind 是独立产品，与 OpenAI 无隶属关系。
+## 使用反馈
+
+**做完报告后，还有哪一步需要手动处理？** 如果中途卡住了，也可以只写停在哪一步。[用中文反馈](https://github.com/MaxHan7/quotarewind/issues/new?template=feedback-zh.yml)时，请用文字或虚构数字说明。GitHub 反馈会公开显示，请勿上传真实日志、截图、密钥、代码或私人信息。
+
+只想反馈价格和功能偏好，可以[回答两道匿名选择题](https://quotarewind.golden-teal-7070.chatgpt.site/zh#pricing)，无需登录。
+
+本仓库用于分发工具和说明，QuotaRewind 是独立产品，与 OpenAI 无隶属关系。

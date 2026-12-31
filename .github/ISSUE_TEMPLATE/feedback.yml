@@ -1,4 +1,4 @@
-name: Product feedback
+name: Product feedback (English)
 description: Tell us what took extra work without sharing logs.
 title: "[Feedback] "
 body:
@@ -21,8 +21,9 @@ body:
   - type: textarea
     id: story
     attributes:
-      label: What were you trying to learn, and where did you get stuck?
-      description: Use words or invented numbers. For a bug please include browser, operating system and app version.
+      label: What did you still have to do by hand, or where did you get stuck?
+      description: A sentence or made-up numbers are enough. For a bug, include your browser, operating system and app version if you can.
+      placeholder: I wanted to check yesterday's usage. After picking my files, I couldn't tell which hours the report covered.
     validations:
       required: true
   - type: checkboxes

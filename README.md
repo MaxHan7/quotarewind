@@ -40,8 +40,8 @@ In the synthetic sample, the balance moves from 78% to 57% in five minutes. Ther
 
 We checked two session totals and 17 period groups against the author's CSV files in the [public evidence package for issue #69458](https://github.com/openai/codex/issues/69458). The selected measurements agreed across all 17 groups. That checks our arithmetic on one sample, not the provider's billing.
 
-**Would batch reports, custom templates or weekly summaries save you time?** [Take the optional two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). You can [browse all 14 example reports](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing) or [download the sample ZIP](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip). QuotaRewind 1.0 is free. No checkout or sign-up.
+**Would batch reports, custom templates or weekly summaries save you time?** [Take the anonymous two-question poll](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing). You can [browse all 14 example reports](https://quotarewind.golden-teal-7070.chatgpt.site/#pricing) or [download the sample ZIP](https://quotarewind.golden-teal-7070.chatgpt.site/QuotaRewind-batch-sample.zip). QuotaRewind 1.0 is free. No checkout or sign-up.
 
-**What did you still have to do by hand?** [Open a feedback issue](https://github.com/MaxHan7/quotarewind/issues/new/choose) with a description or made-up numbers. Never post raw logs, credentials, identifying paths, personal information or customer code.
+**What did you still have to do by hand?** If you got stuck, tell us which step stopped you. [Share feedback in English](https://github.com/MaxHan7/quotarewind/issues/new?template=feedback.yml) using a description or made-up numbers. GitHub issues are public. Keep real logs, screenshots, credentials, identifying paths, personal information and customer code out of your post.
 
 This repository contains the built offline app, guides and a sample verification script. QuotaRewind is an independent utility, unaffiliated with OpenAI.
